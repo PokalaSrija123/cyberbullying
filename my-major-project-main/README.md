@@ -3,7 +3,7 @@
 Automatically detect cyberbullying in text (tweets, comments, posts) using deep learning. Built for fast, production-ready inference and easy experimentation.
 
 ✨ Preview:
-https://konukantilaxman.github.io/my-major-project/
+https://pokalasrija123.github.io/cyberbullying/
 
 🔎 What this project does
 
@@ -49,8 +49,7 @@ https://konukantilaxman.github.io/my-major-project/
 
 🚀 Quickstart:
 
-1) Clone & install:git clone https://github.com/KonukantiLaxman/my-major-project.git
-cd my-major-project
+1) Clone & install:git clone https://pokalasrija123.github.io/cyberbullying/
 
 2) Use sample data to sanity-check
 
@@ -88,22 +87,19 @@ cd my-major-project
 
 If this project helps your research or products, please cite:
 
-@software{konukati2025cyberbullying,
-  author  = {Konukati, Laxman},
+  author  = {pokala srija},
   title   = {Deep Learning Neural Network for Cyberbullying Detection in Social Media},
   year    = {2025},
-  url     = {https://github.com/KonukantiLaxman/my-major-project}
+  url     = {https://pokalasrija123.github.io/cyberbullying/}
 
 
 📩 Contact:
 
-Laxman Konukati
+Pokala Srija
 
-Email: kl752008@gmail.com
+Email: pokalasrija2003@gmail.com
 
-LinkedIn: https://www.linkedin.com/in/konukati-laxman-6856092a5/
-
-GitHub: https://github.com/KonukantiLaxman
+GitHub: https://gitHub.com/PokalaSrija123
 
 📝 License:
 
